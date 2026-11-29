@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jeremiah Louise C. Masias | IT Student Portfolio</title>
+<meta name="description" content="Portfolio of Jeremiah Louise Masias, BS Information Technology student at WVSU Lambunao Campus. Built for CIT 240: Open Source Programming.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;600&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <nav class="nav" aria-label="Main">
+    <a class="logo" href="#top">Jeremiah Masias</a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span></span><span></span></button>
+    <ul id="menu" class="menu">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#opensource">Open source</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><button id="theme" class="theme" type="button" aria-label="Switch to dark theme">Dark</button></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero wrap" id="about">
+    <div class="hero-text">
+      <p class="role">BS Information Technology student</p>
+      <h1>Jeremiah Louise Masias</h1>
+      <p class="lede">I build web applications and care about making them clear, secure and easy to use.</p>
+      <p>I am a 4th year IT student at West Visayas State University – Lambunao Campus. My goal is to finish my degree and join a web or cloud team as a junior developer.</p>
+      <div class="actions">
+        <a class="btn primary" href="#projects">View projects</a>
+        <a class="btn" href="https://github.com/jeremiahlouisemasias-lgtm" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="https://github.com/miahmih" target="_blank" rel="noopener">GitHub 2</a>
+        <a class="btn" href="https://www.linkedin.com/in/jeremiah-louise-c-masias-32b699331/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+    <figure class="portrait">
+      <img src="pictures/25f68ca8-1322-4b4c-8cdb-41587ccef082.jpg" alt="Portrait of Jeremiah Louise Masias" width="480" height="560">
+    </figure>
+    <dl class="facts">
+      <div><dt>School</dt><dd>WVSU Lambunao</dd></div>
+      <div><dt>Program</dt><dd>BSIT, 4th year</dd></div>
+      <div><dt>Interests</dt><dd>Web, cloud, security</dd></div>
+      <div><dt>Course</dt><dd>CIT 240 Open Source</dd></div>
+    </dl>
+  </section>
+
+  <section class="wrap" id="skills">
+    <h2>Technical skills</h2>
+    <p class="intro">Grouped by how I use them.</p>
+    <div class="skills">
+      <article><h3>Languages</h3><ul class="badges"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>PHP</li><li>SQL</li></ul></article>
+      <article><h3>Tools &amp; platforms</h3><ul class="badges"><li>Git</li><li>GitHub</li><li>MySQL</li><li>XAMPP</li><li>VS Code</li><li>Claude</li></ul></article>
+      <article><h3>Practices</h3><ul class="badges"><li>Semantic HTML</li><li>Responsive design</li><li>Accessibility</li><li>Version control</li></ul></article>
+    </div>
+  </section>
+
+  <section class="wrap" id="projects">
+    <h2>Featured projects</h2>
+    <p class="intro">Three things I built. Each has its source code and a live demo.</p>
+    <div class="filters" role="group" aria-label="Filter projects">
+      <button class="chip active" data-filter="all" type="button">All</button>
+      <button class="chip" data-filter="game" type="button">Game</button>
+      <button class="chip" data-filter="webapp" type="button">Web app</button>
+      <button class="chip" data-filter="portfolio" type="button">Portfolio</button>
+    </div>
+    <div class="grid">
+      <article class="card" data-cat="game">
+        <img src="pictures/Screenshot%202026-11-28%20143856.png" alt="Title screen of The Gem of Memorias, a pixel-art story game" width="640" height="400" loading="lazy">
+        <div class="card-body">
+          <h3>The Gem of Memorias</h3>
+          <p>A pixel-art short story game for the web, made as a commission project for senior high students.</p>
+          <ul class="tags"><li>HTML5</li><li>CSS3</li><li>JavaScript</li></ul>
+          <p class="links"><a href="https://github.com/miahmih/The-Gem-of-Memorias-STORY-PROJECT" target="_blank" rel="noopener">Source code</a><a href="https://tgom.netlify.app/" target="_blank" rel="noopener">Live demo</a></p>
+        </div>
+      </article>
+      <article class="card" data-cat="webapp">
+        <img src="pictures/Screenshot%202026-11-29%20084944.png" alt="Home page of the University Clinic Management System" width="640" height="400" loading="lazy">
+        <div class="card-body">
+          <h3>UCMS</h3>
+          <p>A WVSU clinic management system for student health records (2nd year project). The live demo shows the front end only; the PHP and MySQL backend runs locally on XAMPP.</p>
+          <ul class="tags"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>PHP</li><li>MySQL</li></ul>
+          <p class="links"><a href="https://github.com/jeremiahlouisemasias-lgtm/UNIVERSITY-CLINIC" target="_blank" rel="noopener">Source code</a><a href="https://jeremiahlouisemasias-lgtm.github.io/UNIVERSITY-CLINIC/" target="_blank" rel="noopener">Live demo</a></p>
+        </div>
+      </article>
+      <article class="card" data-cat="portfolio">
+        <img src="pictures/Screenshot%202026-11-29%20103031.png" alt="Home page of my earlier portfolio website" width="640" height="400" loading="lazy">
+        <div class="card-body">
+          <h3>Earlier portfolio</h3>
+          <p>An earlier version of my personal portfolio website.</p>
+          <ul class="tags"><li>HTML5</li><li>CSS3</li></ul>
+          <p class="links"><a href="https://github.com/miahmih/protfolio-2-C-windows" target="_blank" rel="noopener">Source code</a><a href="https://miahmih.github.io/protfolio-2-C-windows/" target="_blank" rel="noopener">Live demo</a></p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="wrap" id="opensource">
+    <h2>Open source &amp; capstone</h2>
+    <p class="intro">Highlights from CIT 240.</p>
+    <div class="grid">
+      <article class="note"><h3>This portfolio</h3><p>My CIT 240 capstone, written in HTML5, CSS3 and vanilla JavaScript, and published with GitHub Pages.</p></article>
+      <article class="note"><h3>Pull request</h3><p>A pull request I opened on the CIT 240 class developer directory repository.</p><p class="links"><a href="https://github.com/lukearaquil/cit240-developer-directory/pull/5" target="_blank" rel="noopener">View pull request</a></p></article>
+      <article class="note"><h3>Git workflow</h3><p>I save my work in small commits with clear messages, such as <code>feat: initial portfolio build</code>.</p></article>
+    </div>
+  </section>
+
+  <section class="wrap contact" id="contact">
+    <h2>Get in touch</h2>
+    <p class="intro">Open to internships and junior roles. I reply within two working days.</p>
+    <ul class="contact-list">
+      <li><span>Email</span><a href="mailto:jeremiahlouise.masias@wvsu.edu.ph">jeremiahlouise.masias@wvsu.edu.ph</a></li>
+      <li><span>GitHub</span><a href="https://github.com/jeremiahlouisemasias-lgtm" target="_blank" rel="noopener">github.com/jeremiahlouisemasias-lgtm</a></li>
+      <li><span>GitHub 2</span><a href="https://github.com/miahmih" target="_blank" rel="noopener">github.com/miahmih</a></li>
+      <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/jeremiah-louise-c-masias-32b699331/" target="_blank" rel="noopener">linkedin.com/in/jeremiah-louise-c-masias</a></li>
+    </ul>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap foot">
+    <p>&copy; <span id="year">2026</span> Jeremiah Louise Masias. All rights reserved.</p>
+    <p>Built with HTML, CSS and JavaScript for CIT 240. <a href="#top">Back to top</a></p>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
