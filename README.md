@@ -2,7 +2,8 @@
 
 A responsive personal portfolio built for **CIT 240: Open Source Programming** (Option 1: Vanilla Web Stack). It uses plain HTML5, CSS3 and JavaScript, with no frameworks, and is hosted on GitHub Pages.
 
-**Live site:** https://jeremiahlouisemasias-lgtm.github.io/portfolio/
+**Live site:** (https://jeremiahlouisemasias-lgtm.github.io/portfolio-in-CIT240/)
+
 
 ## About
 I am a 4th year BS Information Technology student at West Visayas State University – Lambunao Campus. This site shows my skills, three featured projects and my CIT 240 open source work.
